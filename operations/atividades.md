@@ -12,15 +12,15 @@ Quem acompanha o projeto.
 
 ## Onde fica
 
-`/central/activities`. A vista alterna com Execuções.
+`/central/activities`. No menu do IA Operations é o item **Atividades**. A leitura do que ainda está rodando fica em Execuções.
 
 ## O que a tela mostra
 
 ![Lista de Atividades dos últimos 7 dias](.gitbook/assets/atividades-01.png)
 
-O título é **Atividades**. O canto marca **57 atividades**.
+O título é **Atividades**. A descrição é **O trabalho realizado pelos colaboradores digitais e pelo seu Copilot.** O canto marca **N atividades** e o tempo total do recorte.
 
-O trabalho realizado pelos colaboradores digitais e pelo Copilot.
+As vistas são **Lista**, **Linha do tempo**, **Por tarefa** e **Resumos**. Pode aparecer o aviso **Históricos não gerados**, com a opção de **Reprocessar** quando fizer sentido.
 
 {% hint style="info" %}
 A lista serve para ler o que já aconteceu. O estado de cada execução em andamento, e o que ainda vai rodar hoje, fica em Execuções.
@@ -29,19 +29,19 @@ A lista serve para ler o que já aconteceu. O estado de cada execução em andam
 | Status | O que significa |
 | --- | --- |
 | Sucesso | Terminou bem |
-| Falha | Terminou com falha |
+| Falha / Execução falhou | Terminou com falha |
 
 Não há, nesta lista, os status de espera da execução. Aguardando, executando e cancelado são leitura de Execuções. Aqui o trabalho já fechou em sucesso ou falha.
 
 ## Campos
 
-Busca e dia. O dia recorta o que você quer reler. A busca acha o item dentro desse recorte.
+Busca, colaborador, tarefa, origem, tipo, canal, status, período (por exemplo **Últimos 7 dias**), quem executou e ambiente. O período recorta o que você quer reler. A busca acha o item dentro desse recorte.
 
 ## O que dá para fazer
 
-Buscar, ver o dia, ver falhas com nova tentativa, exportar e atualizar.
+Buscar, filtrar, trocar a vista, **Atualizar**, **Exportar** e, no aviso de históricos, **Reprocessar** quando a tela oferecer.
 
-Falhas com nova tentativa mostra o que não terminou bem e pode ser disparado de novo. Exportar tira uma cópia do que a lista está mostrando. Atualizar busca o que entrou desde que a tela abriu.
+Exportar tira uma cópia do que a lista está mostrando. Atualizar busca o que entrou desde que a tela abriu.
 
 ## Limite atual
 
