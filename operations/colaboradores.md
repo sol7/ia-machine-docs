@@ -18,9 +18,9 @@ Quem tem projeto e não é Viewer. Sem projeto, ou com o papel Viewer, a entrada
 
 ![Lista de colaboradores digitais](.gitbook/assets/colaboradores-01.png)
 
-O título é **Colaborador Digital**. O canto marca **3 colaboradores digitais disponíveis em sua plataforma**.
+O título é **Colaborador Digital**. O canto marca quantos o filtro atual deixa ver, no formato **N colaboradores digitais disponíveis em sua plataforma** (ou o singular, quando for um).
 
-Cada colaborador tem nome, descrição e um estado ativo ou inativo. A busca se chama **Buscar colaboradores digitais...**. Ela procura no nome e na descrição. Inativo continua na lista: o cadastro existe e não está em uso. O Meu Copilot pessoal não entra aqui, mesmo que você tenha acabado de criá-lo.
+Cada colaborador tem nome, descrição e um estado ativo ou inativo. A barra de filtros traz a busca **Buscar colaboradores digitais...** (nome e descrição), o status (**Todos**, **Ativos**, **Inativos**) e a especialidade. O padrão ao abrir a lista é **Ativos**: inativo continua cadastrado, mas só aparece se você mudar o filtro. O Meu Copilot pessoal não entra aqui, mesmo que você tenha acabado de criá-lo.
 
 {% hint style="success" %}
 A criação concluída mostra "Colaborador digital criado com sucesso."
@@ -28,11 +28,11 @@ A criação concluída mostra "Colaborador digital criado com sucesso."
 
 ## Campos
 
-A busca pelo nome e pela descrição.
+A busca pelo nome e pela descrição, o filtro de status e o filtro de especialidade.
 
 ## O que dá para fazer
 
-Buscar, criar, abrir e excluir. A exclusão vai para a lixeira.
+Filtrar, buscar, criar (**Criar Colaborador Digital**), abrir a **Lixeira** do projeto (quando o papel permitir), abrir a ficha e excluir. A exclusão vai para a lixeira.
 
 {% hint style="danger" %}
 A exclusão pede confirmação. Um snapshot vai para a Lixeira do projeto. Canais, memória, versões e agendas não voltam.
