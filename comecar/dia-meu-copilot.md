@@ -14,7 +14,7 @@ O [Primeiro acesso](comecar/primeiro-acesso.md) abre a mesma caixa num outro mom
 
 Na aba **IA Assistant**, abra o **Meu Copilot**.
 
-![Caixa do Meu Copilot com uma pessoa esperando e o e-mail conectado](.gitbook/assets/dia-meu-copilot-01.png)
+![Home do Meu Copilot no chat](.gitbook/assets/dia-meu-copilot-01.png)
 
 O alto deste print:
 

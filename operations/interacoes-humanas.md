@@ -16,7 +16,7 @@ Quem acompanha a operação. O link público é a página de quem responde sem e
 
 ## O que a tela mostra
 
-![Fila de interações humanas vazia no recorte](.gitbook/assets/interacoes-humanas-01.png)
+![Fila de interações humanas no recorte](.gitbook/assets/interacoes-humanas-01.png)
 
 O título é **Human-in-the-Loop**. A descrição é **Interações humanas para decisões, validações e informações.** Sem itens no filtro, o centro diz **Nenhuma interação neste recorte.** Com itens, a lista traz código, solicitação, tarefa, colaborador digital, tipo, responsável, prazo e estado.
 

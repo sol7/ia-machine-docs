@@ -12,7 +12,7 @@ description: "Ler a fila de Interações humanas no recorte dos últimos 30 dias
 
 Na aba **IA Operations**, em **Força de trabalho**, clique em **Interações humanas**.
 
-![Fila de interações humanas vazia nos últimos 30 dias](.gitbook/assets/interacoes-humanas-01.png)
+![Fila de interações humanas nos últimos 30 dias](.gitbook/assets/interacoes-humanas-01.png)
 
 O título é **Human-in-the-Loop**. O texto debaixo é **Interações humanas para decisões, validações e informações.** O período marcado é **Últimos 30 dias**. Ao lado está **Notificações de interações**.
 
