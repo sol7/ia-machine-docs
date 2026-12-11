@@ -11,7 +11,7 @@ Anuncie no início de cada turno de documentação: "Estou usando documentar-cli
 | Wiki publicada (GitBook) | Sai do git `ia-machine-docs` → site tipo `https://ia-machine.gitbook.io/...` |
 | Produto (login + prints) | Secret `IAMACHINE_BASE_URL` = URL do **app** onde a pessoa entra com e-mail e senha |
 
-`IAMACHINE_BASE_URL` **não** é a URL do GitBook. É a origem do app (sem barra final), ex.: `https://app.suaempresa.com`.
+`IAMACHINE_BASE_URL` **não** é a URL do GitBook. É a origem do app (sem path): `https://app.iamachine.com.br`. A rota `/chat` é só uma tela.
 
 ## Ferramentas
 

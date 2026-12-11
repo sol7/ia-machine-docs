@@ -8,7 +8,7 @@ Nomes obrigatórios no ambiente do agente (Cloud Agent Secrets ou secrets do Age
 
 | Nome | Uso |
 |---|---|
-| `IAMACHINE_BASE_URL` | Origem do **app** do produto (login), sem barra final (ex.: `https://app.exemplo.com`). **Não** é a URL do GitBook (`https://ia-machine.gitbook.io/...`). O GitBook só publica o markdown/PNG que está na `main` do `ia-machine-docs`. |
+| `IAMACHINE_BASE_URL` | Origem do **app** do produto (login), sem path: `https://app.iamachine.com.br`. **Não** use `/chat` no secret nem a URL do GitBook. O GitBook só publica o markdown/PNG que está na `main` do `ia-machine-docs`. |
 | `IAMACHINE_EMAIL` | Conta de documentação com acesso às telas publicáveis |
 | `IAMACHINE_PASSWORD` | Senha dessa conta |
 

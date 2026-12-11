@@ -6,21 +6,29 @@ Agente Agent SDK que documenta a wiki de cliente (`sol7/ia-machine-docs`) no mod
 
 | | Exemplo | Secret / origem |
 |---|---|---|
-| **Produto** (login, telas, prints) | `https://app.suaempresa.com` | `IAMACHINE_BASE_URL` |
+| **Produto** (login, telas, prints) | `https://app.iamachine.com.br` | `IAMACHINE_BASE_URL` |
 | **Wiki GitBook** (site publicado) | `https://ia-machine.gitbook.io/ia-machine-docs/...` | Git Sync da branch `main` deste repo |
 
-O agente **escreve markdown + PNG no git**. O GitBook só espelha o que está em `main`. Prints vêm do **app**, não do GitBook.
+O agente **escreve markdown + PNG no git**. O GitBook só espelha o que está em `main`. Prints vêm do **app**, não do GitBook. A rota `/chat` é só uma tela; o secret usa a **origem** sem path.
 
 ## Secrets (e-mail + senha)
 
-Cadastre no deploy do agente (nunca no git):
+**Nunca** cole senha no chat, na branch ou no PR. Cadastre no painel do agente hospedado:
 
-- `IAMACHINE_BASE_URL` — origem do app, sem `/` final
-- `IAMACHINE_EMAIL` — conta de documentação
-- `IAMACHINE_PASSWORD`
-- Opcional: `IAMACHINE_PROJECT_ID`, `IAMACHINE_TOTP_SECRET`
+1. Abra [Deployed Agents](https://cursor.com/dashboard/deployed-agents) → agente `docs-cliente` (depois do deploy)
+2. Em **Secrets** / Environment, crie:
 
-Depois de saber o host do app, libere egress desse domínio no hosting do agente.
+| Nome | Valor |
+|---|---|
+| `IAMACHINE_BASE_URL` | `https://app.iamachine.com.br` |
+| `IAMACHINE_EMAIL` | e-mail da conta de documentação |
+| `IAMACHINE_PASSWORD` | senha dessa conta |
+
+Opcional: `IAMACHINE_PROJECT_ID`, `IAMACHINE_TOTP_SECRET`.
+
+Para Cloud Agents que usam a skill no Customize (sem o agente hospedado), os mesmos nomes vão em [Cloud Agents Secrets](https://cursor.com/dashboard) / secrets do environment — não no App Secrets de app publicado.
+
+Libere egress de `app.iamachine.com.br` no hosting do agente.
 
 ## Loop local
 

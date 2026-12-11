@@ -38,7 +38,7 @@ export default defineTool({
       required,
       optional,
       reminder:
-        "IAMACHINE_BASE_URL é a origem do app de login (ex.: https://app.suaempresa.com), sem barra final. Não use a URL do GitBook (ia-machine.gitbook.io). A wiki publicada sai do git ia-machine-docs na main. Sem ready=true, documente o texto e marque captura bloqueada pelo nome do secret.",
+        "IAMACHINE_BASE_URL é https://app.iamachine.com.br (origem, sem /chat). Não use a URL do GitBook. Sem ready=true, documente o texto e marque captura bloqueada pelo nome do secret.",
     };
   },
 });
