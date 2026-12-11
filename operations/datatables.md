@@ -22,13 +22,13 @@ Quem administra os dados do projeto.
 
 ![DataTables do projeto](.gitbook/assets/datatables-01.png)
 
-O título é **DataTables**. O canto marca **1 tabelas**.
+O título é **DataTables**. A descrição é **Armazene e compartilhe dados estruturados entre tarefas e execuções.** O canto marca **N tabelas · N linhas**.
 
-O resumo mostra quantas tabelas e quantas linhas existem. Cada linha mostra o nome, a quantidade de linhas, a visibilidade, o ciclo de vida, a expiração e a última atualização. Uma tabela persistente não expira. Uma tabela com prazo mostra a janela em horas. A coluna de expiração é o que diz até quando essa janela vale.
+A vista alterna **Lista** e **Cards**. As abas recortam **Todas**, **Privadas**, **Públicas**, **Com expiração** e **Persistentes**. Cada linha mostra o nome, a quantidade de linhas, a visibilidade, o ciclo de vida, a expiração e a última atualização. Uma tabela persistente não expira (**Sem expiração**). Uma tabela com prazo mostra a janela em horas. A coluna de expiração é o que diz até quando essa janela vale.
 
 ## Campos
 
-Busca por **Buscar DataTables...**. Visibilidade: pública ou privada. Permanência: persistente ou janela. **Nova DataTable** pede o nome, a visibilidade e o ciclo de vida. A descrição é opcional.
+Busca por **Buscar DataTables...**, filtro de **Visibilidade** e de **Persistência**. **Nova DataTable** pede o nome, a visibilidade e o ciclo de vida. A descrição é opcional.
 
 Pública ou privada diz quem alcança a tabela. Persistente ou janela diz se ela fica ou se expira. A descrição ajuda quem procura na lista. Não substitui o nome.
 
