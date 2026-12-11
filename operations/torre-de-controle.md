@@ -1,6 +1,6 @@
 # Torre de Controle
 
-A Torre é o painel da operação no projeto aberto. Ela não cria o colaborador nem desenha a tarefa. Ela mostra o período, deixa filtrar por quem executa e reúne os blocos em que a empresa lê o que está acontecendo. Quando você precisa falar com um colaborador a partir daqui, a barra de lançamento abre o chat dele com o texto já digitado.
+A Torre é o painel da operação no projeto aberto. Ela não cria o colaborador nem desenha a tarefa. Ela mostra o período, deixa filtrar por quem executa e reúne os blocos em que a empresa lê o que está acontecendo. Quando você escolhe um colaborador e usa a barra de lançamento, a plataforma abre o chat dele com o texto já digitado.
 
 ## Para que serve
 
@@ -8,28 +8,33 @@ Reúne a visão do que a operação está fazendo, inclusive as execuções do d
 
 ## Quem vê
 
-Quem tem o projeto aberto.
+Quem tem o projeto aberto. Sem projeto, a tela pede para escolher ou criar um.
 
 ## Onde fica
 
-`/central`.
+`/central`. No menu do IA Operations é o item **Torre de Controle**, no topo, sem grupo com título. É a casa da aba IA Operations.
 
 ## O que a tela mostra
 
 ![Torre de Controle no período Hoje](.gitbook/assets/torre-de-controle-01.png)
 
-O título é **Torre de Controle**, com a marca **VISÃO EXECUTIVA**. O período marcado é **Hoje**. Ao lado, **ao vivo**.
+O título é **Torre de Controle**. Acima dele aparece **Visão executiva**; abaixo, **Equipe de colaboradores digitais**. O período marcado é **Hoje**, **Semana** ou **Mês**. Ao lado, **ao vivo**, com a hora da última atualização (por exemplo, "há 2s").
 
-Período: Hoje, Semana, Mês. Filtro por colaborador digital. Indicador ao vivo com a hora da última atualização. A hora diz quando os números foram atualizados. Se o período é Hoje e o filtro é um colaborador, os blocos falam desse recorte, não da empresa inteira em qualquer data.
+Na visão executiva, de cima para baixo:
 
-| Bloco | O que a tela reúne |
+| Bloco | O que a pessoa vê |
 | --- | --- |
-| Visão executiva | Impacto, equipe de colaboradores digitais, inteligência e decisões, ritmo de trabalho, diário da equipe e indicadores de operação. Cada ponto do diário da equipe é uma execução. |
-| Visão tática | Conversa acoplada ao colaborador escolhido e as abas da visão tática. |
-| Barra de lançamento | Texto e voz que abrem o chat principal daquele colaborador. |
-| Insights | Tipo, colaborador, abrir detalhe e excluir. |
+| Operação agora | Três cartões: **Precisa de você**, **Acontecendo agora** e **A seguir**. Cada um abre o detalhe por colaborador. |
+| Filtro de colaboradores | Avatares (incluindo todos) e o botão **Operar um colaborador digital**. Com um colaborador escolhido, aparece a barra de texto e voz que abre o chat dele. |
+| Resultado no período | Números do recorte (atuantes, tarefas agendadas, executadas, concluídas, taxa de sucesso) e o valor gerado / capacidade recuperada, mais o resumo da operação (colaboradores ativos, tarefas cadastradas, automatizadas). |
+| Diário da Equipe | Cada bolinha é uma execução, por colaborador e horário. |
+| Equipe de colaboradores digitais | Ranking e estado dos colaboradores no recorte. |
+| Ritmo de trabalho | Agenda e ritmo do período. |
+| Inteligência & decisões | Insights: tipo, colaborador, abrir detalhe e excluir. |
 
-A visão executiva é o retrato do recorte. A visão tática desce ao colaborador escolhido e mostra a conversa dele. O insight é um item com tipo e colaborador: dá para abrir o detalhe ou excluir. Excluir tira o insight da Torre. Não apaga a execução que o originou.
+Há também a **Visão tática**: conversa e abas acopladas ao colaborador escolhido. Ela não é a visão padrão ao abrir `/central`.
+
+Se o período é Hoje e o filtro é um colaborador, os blocos falam desse recorte, não da empresa inteira em qualquer data. Excluir um insight tira o item da Torre. Não apaga a execução que o originou.
 
 ## Campos
 
@@ -37,21 +42,21 @@ O período e o colaborador digital do filtro.
 
 ## O que dá para fazer
 
-Trocar o período, filtrar por colaborador, abrir um insight e lançar o chat daquele colaborador. Para um painel em tela cheia, use o Modo TV. Ele não está no menu lateral.
+Trocar o período, filtrar por colaborador, abrir os cartões de Operação agora, operar um colaborador pela barra, abrir um insight e ir para a visão tática. Para um painel em tela cheia, use o Modo TV. Ele não está no menu lateral.
 
 <table data-view="cards"><thead><tr><th>A partir da Torre</th><th data-card-target data-type="content-ref">Abrir</th></tr></thead><tbody><tr><td><strong>Modo TV</strong><br>Tela cheia para painel. Não está no menu lateral.</td><td><a href="modo-tv.md">modo-tv</a></td></tr><tr><td><strong>Atividades</strong><br>O que a operação fez no período.</td><td><a href="atividades.md">atividades</a></td></tr><tr><td><strong>Execuções</strong><br>Lista ou linha do tempo do que rodou.</td><td><a href="execucoes.md">execucoes</a></td></tr><tr><td><strong>Interações humanas</strong><br>Fila do que o fluxo parou para uma pessoa decidir.</td><td><a href="interacoes-humanas.md">interacoes-humanas</a></td></tr></tbody></table>
 
 ## Limite atual
 
-O detalhe interno de cada bloco da visão executiva, além dos nomes desta página, não está descrito aqui. O que está descrito é o recorte, o filtro, o indicador ao vivo e o que cada bloco reúne.
+O detalhe interno de cada métrica, além dos nomes desta página, não está descrito aqui. O que está descrito é o recorte, o filtro, o indicador ao vivo e o que cada bloco reúne na ordem da tela.
 
 ## Dúvidas comuns
 
 **O diário da equipe é um texto escrito por alguém?**
-Cada ponto do diário da equipe é uma execução. Para ver status, origem e o que ainda vai rodar, abra Execuções.
+Cada ponto do Diário da Equipe é uma execução. Para ver status, origem e o que ainda vai rodar, abra Execuções.
 
 **Mandei um texto pela barra e ele já foi para o cliente?**
-A barra abre o chat principal daquele colaborador com a mensagem digitada. O envio para fora continua dependendo do que o chat pedir. No Copilot pessoal, nada sai sem o ok de quem conversa.
+A barra abre o chat daquele colaborador com a mensagem digitada. O envio para fora continua dependendo do que o chat pedir. No Copilot pessoal, nada sai sem o ok de quem conversa.
 
 **Quero deixar a Torre numa TV da sala.**
 Abra o Modo TV, em `/central/tv`. Ele alterna cenas em tela cheia. Não há um item com esse nome no menu lateral.
