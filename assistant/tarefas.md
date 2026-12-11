@@ -20,15 +20,15 @@ Sem projeto selecionado, a tela pede: "Selecione um projeto para ver as tarefas 
 
 ## O que a tela mostra
 
-![Tarefas agendadas sem nenhuma tarefa](.gitbook/assets/tarefas-01.png)
+![Tarefas agendadas do Meu Copilot](.gitbook/assets/tarefas-01.png)
 
-O título é **Tarefas agendadas**. O centro diz **Nenhuma tarefa agendada ainda**.
+O título é **Tarefas agendadas**. A descrição é **Execute tarefas de forma agendada ou sempre que precisar delas.**
 
 Esta lista é sua. A lista **Tarefas** da operação, ligada a um colaborador digital, é outra lista.
 
-O cartão mostra a última execução e o status, ou **Ainda não executou**, e a próxima data. Uma tarefa pode estar pausada ou concluída. Pausada deixa de disparar e continua na lista. Concluída chegou ao fim da duração que você escolheu. Um modelo alterado pelo administrador leva a marca **Personalizada pelo administrador**.
+Cada cartão mostra a frequência, a última execução e o status (por exemplo **Concluído**), ou **Ainda não executou**, e a próxima data. Uma tarefa pode estar pausada ou concluída. Pausada deixa de disparar e continua na lista. Concluída chegou ao fim da duração que você escolheu. Um modelo alterado pelo administrador leva a marca **Personalizada pelo administrador**.
 
-Se ainda não houver nenhuma, a tela mostra **Nenhuma tarefa agendada ainda** e **Modelos para começar**. O modelo é um ponto de partida. Ele pode exigir um canal. Sem esse canal, o modelo fica indisponível em vez de criar uma tarefa que não conseguiria enviar.
+Se ainda não houver nenhuma, a tela mostra **Nenhuma tarefa agendada ainda** e **Modelos para começar**. Com tarefas, os modelos continuam abaixo para você partir de um ponto pronto. O modelo pode exigir um canal (**Requer e-mail conectado** ou WhatsApp). Sem esse canal, o modelo fica indisponível em vez de criar uma tarefa que não conseguiria enviar.
 
 ## Campos
 
