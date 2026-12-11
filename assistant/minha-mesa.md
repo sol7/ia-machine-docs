@@ -16,7 +16,9 @@ Qualquer pessoa no IA Assistant. A tela permanece quando já existe um projeto s
 
 ## O que a tela mostra
 
-A saudação usa o horário e o primeiro nome: **Bom dia,**, **Boa tarde,** ou **Boa noite,**. O título é **Sua mesa de trabalho**. O botão é **Começar pelo mais urgente**. Quando há itens, a linha diz quantos precisam de você.
+![Minha Mesa com a seleção inicial da fila](.gitbook/assets/minha-mesa-01.png)
+
+A saudação usa o horário e o primeiro nome: **Bom dia,**, **Boa tarde,** ou **Boa noite,**. O título é **Sua mesa de trabalho**. O botão é **Começar pelo mais urgente**. Quando há itens, a linha diz quantos precisam de você (por exemplo, **N itens na seleção inicial da fila**).
 
 Quatro cartões ficam logo abaixo. **Pessoas**, **Com o Copilot** e **Decisões** recortam a lista **Precisa de você**. **Respondidas hoje** conta o que já foi respondido. Quando há número, o cartão mostra o tempo **poupados (estimado)**.
 

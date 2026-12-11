@@ -1,10 +1,10 @@
 # Interações
 
-Interações é o histórico vivo do Assistant. Não é uma tela com endereço próprio e não é a fila de Interações humanas da operação. Aquela fila espera uma decisão de alguém sobre um fluxo. Esta lista só ajuda você a reabrir uma conversa.
+Interações é o histórico vivo do Assistant. No menu, a lista compacta ajuda a reabrir uma conversa recente. **Ver todas** abre a tela **Minhas conversas**. Não é a fila de Interações humanas da operação: aquela espera uma decisão de alguém sobre um fluxo.
 
 ## Para que serve
 
-Achar uma conversa já feita no Assistant.
+Achar uma conversa já feita no Assistant e reabri-la no chat.
 
 ## Quem vê
 
@@ -12,35 +12,41 @@ A pessoa dona das conversas.
 
 ## Onde fica
 
-Lista viva no menu. Não é uma rota própria. “Ver todas” abre a lista completa.
+A lista viva fica no grupo **Interações** do menu do IA Assistant. **Ver todas** abre `/central/conversations`, com o título **Minhas conversas**.
 
 ## O que a tela mostra
 
-![Menu do Assistant com a lista de interações](.gitbook/assets/interacoes-01.png)
+![Minhas conversas com filtros e lista](.gitbook/assets/conversas-01.png)
 
-O menu mostra **INTERAÇÕES**, a busca **Buscar interações...** e o grupo **ÚLTIMOS 7 DIAS**.
+No menu, **INTERAÇÕES** traz a busca e o agrupamento por período (por exemplo **Hoje** e **Ontem**).
 
-Busca, filtro por projeto e agrupamento por período. O projeto deste filtro é a pasta de conversas, não o seletor da empresa. O período agrupa o que é recente e o que ficou para trás, para você não depender só da busca.
+Na tela **Minhas conversas**, a descrição é **Suas conversas com os colaboradores — filtre e abra no chat**. O resumo mostra quantas conversas há no recorte, a avaliação média, quantas foram resolvidas e o tempo médio. Dá para buscar (**Buscar por nome ou área…**), exportar em **CSV** ou **PDF**, filtrar por colaborador, canal (**Todas**, **Web**, **WhatsApp**, **E-mail**), status (**Todas**, **Ativas**, **Resolvidas**) e período (**Todas**, **Hoje**, **Semana**, **Mês**).
+
+A lista traz colaborador, assunto, canal, data e status. Abrir uma linha volta para o chat daquela conversa.
 
 ## Campos
 
-O texto da busca e o projeto usado no filtro.
+No menu: busca e o agrupamento por período. Em **Minhas conversas**: busca, colaborador, canal, status e período.
 
 ## O que dá para fazer
 
-Buscar, filtrar por projeto e abrir a lista completa. A conversa aberta volta para o chat, com o mesmo destinatário de quando ela foi feita.
+Buscar no menu, abrir **Ver todas**, filtrar a lista completa, exportar e reabrir a conversa no chat.
 
 ## Limite atual
 
-Não há uma rota própria para esta lista. Ela mora no menu do Assistant.
+A lista do menu não substitui **Minhas conversas** quando você precisa de filtro, exportação ou do histórico longo. A fila de aprovações e prazos de fluxo continua em Interações humanas, na aba IA Operations.
+
+{% content-ref url="/operations/interacoes-humanas" %}
+[Interações humanas](/operations/interacoes-humanas)
+{% endcontent-ref %}
 
 ## Dúvidas comuns
 
-**Não acho o endereço desta tela para mandar a alguém.**
-Não existe. É uma lista do menu. A outra pessoa não vê as suas interações.
-
-**Filtrei pelo projeto e sumiu uma conversa que eu lembro.**
-O filtro usa a pasta de conversas. Uma conversa que está em outra pasta, ou em nenhuma, não entra nesse recorte. Limpe o filtro ou use só a busca.
+**Não acho o endereço da lista do menu para mandar a alguém.**
+A lista compacta mora no menu. A tela completa é `/central/conversations`. A outra pessoa não vê as suas conversas.
 
 **Esta lista é a fila de aprovações?**
 Não. Aprovação, prazo e resposta de um fluxo ficam em Interações humanas, na aba IA Operations.
+
+**Filtrei e sumiu uma conversa que eu lembro.**
+Confira colaborador, canal, status e período. Limpe os filtros ou use a busca.
