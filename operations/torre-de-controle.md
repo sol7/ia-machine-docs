@@ -25,7 +25,7 @@ Na visão executiva, de cima para baixo:
 | Bloco | O que a pessoa vê |
 | --- | --- |
 | Operação agora | Três cartões: **Precisa de você**, **Acontecendo agora** e **A seguir**. Cada um abre o detalhe por colaborador. |
-| Filtro de colaboradores | Avatares (incluindo todos) e o botão **Operar um colaborador digital**. Com um colaborador escolhido, aparece a barra de texto e voz que abre o chat dele. |
+| Filtro de colaboradores | Avatares (incluindo todos), o campo **Buscar colaboradores digitais...** e o botão **Operar um colaborador digital**. Com um colaborador escolhido, aparece a barra de texto e voz que abre o chat dele. |
 | Resultado no período | Números do recorte (atuantes, tarefas agendadas, executadas, concluídas, taxa de sucesso) e o valor gerado / capacidade recuperada, mais o resumo da operação (colaboradores ativos, tarefas cadastradas, automatizadas). |
 | Diário da Equipe | Cada bolinha é uma execução, por colaborador e horário. |
 | Equipe de colaboradores digitais | Ranking e estado dos colaboradores no recorte. |
