@@ -18,7 +18,7 @@ Os formulários da ficha e da tarefa não aparecem nestas telas. O que este perc
 
 Na barra de cima, a aba **IA Operations** é a da operação. **IA Assistant**, ao lado, continua sendo o chat. No menu, **Colaboradores digitais** fica em **Força de trabalho**, debaixo de **Torre de Controle**. Neste percurso o projeto marcado é **Permissões**. O mesmo nome volta no bloco de baixo, acima do usuário.
 
-![Lista de Colaboradores digitais vazia, com a busca e o botão de criar](.gitbook/assets/07-lista-colaboradores.png)
+![Lista de Colaboradores digitais com busca, filtros e cartões](.gitbook/assets/07-lista-colaboradores.png)
 
 A tela se chama **Colaborador Digital**. O texto debaixo do título diz: **Visualize e gerencie todos os seus colaboradores digitais de decisão estratégica.**
 
@@ -45,7 +45,7 @@ Não há cartão de colaborador neste passo. **Ativos** é só o filtro. Clique 
 
 Depois de salvar, a plataforma abre a página desse colaborador. O breadcrumb diz **Colaborador Digital > Tarefas**. O aviso verde, no canto, confirma: **Colaborador digital criado com sucesso.**
 
-![Colaborador Abel Braga.IA recém-criado, sem rotinas](.gitbook/assets/08-colaborador-criado.png)
+![Ficha do colaborador digital na Visão Geral](.gitbook/assets/08-colaborador-criado.png)
 
 Neste exemplo o cabeçalho mostra:
 
@@ -134,7 +134,7 @@ O bloco ligado ao **Início** é **Raciocínio**. O papel desse bloco, e o do **
 
 A página do colaborador volta com o breadcrumb **Colaborador Digital > Tarefas**. O cabeçalho continua **Abel Braga.IA**, com **um cara tranquilo**, **Especialização: Tecnologia da Informação (TI)**, o interruptor **Ativo** ligado e o botão **Chat**.
 
-![Rotina de Abel Braga.IA com duas tarefas e a próxima execução amanhã às 09:00](.gitbook/assets/12-tarefa-ativa.png)
+![Rotina do colaborador com a lista de tarefas](.gitbook/assets/12-tarefa-ativa.png)
 
 Os contadores agora contam o que foi criado:
 

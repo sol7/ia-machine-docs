@@ -20,7 +20,7 @@ Quem já tem Copilot em outro projeto vê, antes dos passos, a escolha entre tra
 
 No menu lateral, abra o seletor. O projeto marcado com o visto é o que vale para o Copilot, as tarefas e a Torre. Neste percurso o visto está em **Permissões**. A mesma lista tem **+ Adicionar Projeto**.
 
-![Seletor com o projeto Permissões marcado](../.gitbook/assets/primeiro-acesso-01-seletor.png)
+![Seletor de projeto no menu lateral](../.gitbook/assets/primeiro-acesso-01-seletor.png)
 
 O nome **Permissões** volta no bloco de baixo, acima do seu usuário. Confira esse nome antes de continuar. Trocar de projeto no meio do assistente troca o Copilot que você está criando.
 {% endstep %}
@@ -98,7 +98,7 @@ Siga até o passo 6. A barra continua em **40%**: passo pulado não entra em **P
 
 **Autorizações** é o passo 6 de 6, opcional. O texto pede as ferramentas e os conectores que este Copilot pode usar no chat e nas tarefas. Autorizar aqui não cadastra a ferramenta no projeto. O catálogo do projeto continua em **Conectores**, na aba **IA Operations**.
 
-![Passo Autorizações com o botão Criar meu Copilot liberado](../.gitbook/assets/primeiro-acesso-05-autorizacoes.png)
+![Passo Autorizações do Meu Copilot](../.gitbook/assets/primeiro-acesso-05-autorizacoes.png)
 
 O bloco **Ferramentas** lista Visualizar tarefas, Executar tarefas, Visualizar execuções, Visualizar insights, Usar habilidades, Requisições HTTP, Calculadora, Usar Datatables e Criar artefatos.
 

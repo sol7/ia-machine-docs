@@ -18,12 +18,12 @@ Quem tem o projeto aberto.
 
 ![Lista de tarefas dos colaboradores digitais](.gitbook/assets/tarefas-01.png)
 
-O título é **Tarefas**. O canto marca **11 tarefas cadastradas**.
+O título é **Tarefas**. A descrição é **Organize, agende e acompanhe o trabalho dos colaboradores digitais.** O canto marca **N tarefas cadastradas · N ativas**.
 
-Lista ou agenda. A lista serve para achar e filtrar. A agenda serve para ver o horário. Cada tarefa aparece como **Ativa** ou **Inativa**, com **Próxima:** e **Última:**.
+**Lista** ou **Agenda**. A lista serve para achar e filtrar. A agenda serve para ver o horário. Cada tarefa aparece como **Ativa** ou **Inativa**, com o tipo de agendamento, **Última:** e **Próxima:** (por exemplo **Sem previsão** quando é sob demanda).
 
 {% hint style="info" %}
-Se nunca rodou, o texto é **Ainda não executou**. Se a última execução não carregar, a lista continua disponível e avisa que a última execução ficou indisponível.
+Se nunca rodou, o texto é **Ainda não executou**. Se a última execução não carregar, a linha marca **Indisponível** e o aviso diz que não foi possível carregar a última execução; a lista continua disponível.
 {% endhint %}
 
 A lista não some quando a última execução falha ao carregar. Você continua podendo abrir a tarefa. O aviso só diz que aquele dado ficou indisponível.
@@ -43,15 +43,15 @@ A criação confirmada mostra "Tarefa criada com sucesso." A edição mostra "Ta
 
 Nome e descrição identificam a tarefa na lista. O objetivo diz o resultado esperado. A frequência diz quando ela entra na fila. Os quatro são obrigatórios. A frequência ainda pede o detalhe do horário, conforme a tabela.
 
-Filtros da lista: status (todas, ativas, inativas), colaborador digital e agenda (diária, semanal, mensal, intervalo, sob demanda).
+Filtros da lista: **Buscar tarefas...**, status (**Todos**, **Ativa**, **Inativa**), **Colaborador** e **Agendamento** (**Diária**, **Semanal**, **Mensal**, **Intervalo**, **Sob demanda**). Há também **Lixeira** e **Criar Tarefa**.
 
 | Frequência | O que mais a tela pede | Como roda |
 | --- | --- | --- |
 | Diária | Hora da execução | Todo dia nesse horário |
 | Semanal | Dia da semana e hora | Naquele dia da semana, nesse horário. Também existe a forma em dias úteis |
 | Mensal | Dia do mês e hora | Naquele dia do mês, nesse horário |
-| Intervalo Diário | Intervalo em minutos, hora início e hora fim | A cada tantos minutos, dentro dessa faixa |
-| Sob Demanda | Não pede horário | Só roda quando alguém dispara |
+| Intervalo | Intervalo em minutos, hora início e hora fim | A cada tantos minutos, dentro dessa faixa |
+| Sob demanda | Não pede horário | Só roda quando alguém dispara |
 
 O campo **Quando a execução anterior ainda não terminou** escolhe o que fazer se o horário chegou e a anterior segue aberta:
 

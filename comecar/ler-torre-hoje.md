@@ -32,7 +32,7 @@ Abaixo fica a fileira **Todos os colaboradores digitais**, com os retratos de qu
 
 O bloco **Resultado no período** também está em **Hoje**.
 
-![Resultado no período, diário vazio e a equipe no radar](.gitbook/assets/02-torre-resultado.png)
+![Resultado no período na Torre de Controle](.gitbook/assets/02-torre-resultado.png)
 
 Os números deste print:
 
@@ -53,7 +53,7 @@ A linha **A operação** traz a marca **atual** e três totais do projeto, não 
 
 O **Diário da Equipe** diz: **Cada bolinha é uma execução — por colaborador digital e horário.**
 
-![Diário da Equipe vazio, radar da equipe e ritmo de trabalho](.gitbook/assets/03-torre-diario.png)
+![Diário da Equipe e ritmo de trabalho na Torre](.gitbook/assets/03-torre-diario.png)
 
 Neste print o diário está vazio. Os contadores do canto marcam **0 executadas** e **0 agendadas**. O centro diz **Nada por aqui hoje ainda.** A legenda lista **sucesso**, **erro**, **interrompido pelo revisor**, **agendadas** e **em andamento**. O link **Ver logs completos** fica na mesma faixa. Este percurso não abre esse link.
 

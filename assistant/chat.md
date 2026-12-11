@@ -1,6 +1,6 @@
 # Meu Copilot no chat
 
-O Chat é a tela em que o pedido vira conversa. Logo depois de criar o Copilot, a aba **IA Assistant** abre esta tela com o **Meu Copilot** já escolhido. Nada é enviado para fora, por e-mail ou WhatsApp, sem o seu ok. A mesma tela também abre quando a Torre manda você continuar com um colaborador.
+O Chat é a tela em que o pedido vira conversa. No menu do IA Assistant, **Meu Copilot** abre esta casa. Nada é enviado para fora, por e-mail ou WhatsApp, sem o seu ok. A mesma superfície também abre quando a Torre manda você continuar com um colaborador.
 
 ## Para que serve
 
@@ -8,33 +8,25 @@ O Chat é onde o Copilot trabalha com a pessoa. Dá para falar com o Meu Copilot
 
 ## Quem vê
 
-Só essa pessoa conversa com o Meu Copilot. Na criação, a tela diz que só você conversa com ele, nem os administradores do projeto veem essa conversa. A conversa com um colaborador digital é outra conversa, com outro destinatário.
+Só essa pessoa conversa com o Meu Copilot. A criação e o perfil lembram que a conversa é privada. A conversa com um colaborador digital é outra conversa, com outro destinatário.
 
 ## Onde fica
 
-`/chat` e `/agent/[id]/chat/[chatId]`. A aba da esquerda abre o Assistant. A barra da Torre de Controle também abre um chat já com a mensagem digitada, no chat principal daquele colaborador.
+`/chat` e `/agent/[id]/chat/[chatId]`. No menu do IA Assistant é o item **Meu Copilot**, rota `/chat`. A barra da Torre de Controle também abre um chat já com a mensagem digitada, no chat principal daquele colaborador.
 
 ## O que a tela mostra
 
-![Caixa do Meu Copilot com uma pessoa esperando](.gitbook/assets/chat-01.png)
+![Caixa do Meu Copilot na home do chat](.gitbook/assets/chat-01.png)
 
-A saudação é **Boa tarde, Felipe.** A linha diz **1 pessoa espera você. Comece por pamela.** **E-mail** está **Conectado** e **WhatsApp** está **Conectar**.
+A saudação muda com o horário e o seu nome (**Bom dia**, **Boa tarde** ou **Boa noite**). O título pergunta **Como posso ajudar você hoje?** A linha de apoio diz: **Peça em linguagem natural, use uma habilidade da biblioteca ou crie uma tarefa. Eu já conheço seu projeto, seus contatos e o que chegou hoje.**
 
-A saudação usa o horário e o seu nome. O destinatário já é **Meu Copilot**. O campo pede: "Escreva sua solicitação ou aperte / para atalhos rápidos."
+A caixa de mensagem pede **Escreva sua solicitação...**. O destinatário já vem como **Meu Copilot**, com **Fontes** e **Projeto** ao lado. Em **Ferramentas** aparecem atalhos como **Habilidade**, **Tarefa**, **Artefato**, **BIMachine**, **Pesquisar na web** (quando ainda não liberado, a tela marca **Em breve**) e **Todas as ferramentas**.
 
-**E-mail** e **WhatsApp** aparecem como **Conectar**. Há também **Contatos** e **+ Conectar**. O chat em texto não espera esses canais.
+O cartão **Habilidades** explica os prompts padronizados da biblioteca. Sem itens liberados, a mensagem é **Nenhuma habilidade disponível**.
 
-{% hint style="info" %}
-**Progresso de hoje** mostra **Fila zerada** quando não há item na fila.
-{% endhint %}
+**Conversas recentes** traz **Buscar conversas…**. Sem histórico, a lista diz **Nenhuma conversa ainda.**
 
-**Sua Mesa começa aqui.** O texto pede para conectar um canal ou ensinar o Copilot sobre o seu jeito de trabalhar, e diz que a Mesa junta o que espera por você num lugar só. Os atalhos são **Conectar e-mail**, **Conectar WhatsApp** e **Ensinar o Copilot**.
-
-**Para começar** traz pedidos prontos. Um deles entra no campo quando você clica.
-
-Em **Interações**, a lista vazia diz: **Nenhuma interação ainda. Comece uma conversa com um colaborador digital.** A primeira mensagem, neste percurso, sai no **Meu Copilot**, que já está escolhido no campo. Ao lado do destinatário há **Fontes** e **Projeto**. **Posso fazer por você** pode aparecer como **Nada disponível.**
-
-**Minha agenda** mostra o dia. **Seus compromissos** pode estar marcado **Em breve**: as reuniões das agendas ainda não entram nesta tela, e o Copilot prepara cada uma. A linha de baixo pode dizer que nenhuma decisão nem prazo está esperando você. **Você prometeu** e **Te devem** podem ficar em **Nada disponível.**
+À direita, **O que eu acompanho para você** resume onde o Copilot procura antes de responder (**Contatos**, **E-mail**, **WhatsApp**, **Agenda**, **Dados e Arquivos**), cada um com um atalho **Perguntar** quando fizer sentido. **E-mail** e **WhatsApp** podem aparecer como **Conectar** enquanto o canal não estiver configurado. Mais abaixo ficam **Últimos artefatos** e o atalho **Na sua Mesa**, com a contagem da seleção inicial da fila.
 
 ## Campos
 
@@ -42,24 +34,27 @@ O texto da solicitação e o destinatário. Sem destinatário, não há para que
 
 ## O que dá para fazer
 
-Escrever a solicitação, usar um pedido de **Para começar** e conectar e-mail ou WhatsApp quando quiser. Mensagem nova pedida no chat continua pedindo confirmação no próprio chat.
+Escrever a solicitação, escolher uma ferramenta ou habilidade, abrir conversas recentes, conectar e-mail ou WhatsApp quando quiser e ir para a Mesa pelo atalho da fila. Mensagem nova pedida no chat continua pedindo confirmação no próprio chat.
 
 <table data-view="cards"><thead><tr><th>Onde continuar</th><th data-card-target data-type="content-ref">Abrir</th></tr></thead><tbody><tr><td><strong>E-mail</strong><br>O e-mail do Copilot lê a sua caixa e envia em seu nome só quando você pede no chat.</td><td><a href="email.md">email.md</a></td></tr><tr><td><strong>WhatsApp</strong><br>O WhatsApp do Copilot envia mensagens pelo seu número quando você pede no chat.</td><td><a href="whatsapp.md">whatsapp.md</a></td></tr><tr><td><strong>Voz</strong><br>A voz do Copilot serve para respostas em áudio e para a Voz ao Vivo.</td><td><a href="voz.md">voz.md</a></td></tr><tr><td><strong>Tarefas do Copilot</strong><br>Tarefas que o Copilot da pessoa dispara.</td><td><a href="tarefas.md">tarefas.md</a></td></tr><tr><td><strong>Artefatos do chat</strong><br>Meus artefatos e Compartilhado comigo.</td><td><a href="artefatos.md">artefatos.md</a></td></tr></tbody></table>
 
 ## Limite atual
 
-Nada sai sem o ok da pessoa. **Em breve**, em compromissos, ainda não está nesta tela. A voz, o e-mail e o WhatsApp podem continuar **Não configurado**. O chat em texto funciona assim mesmo.
+Nada sai sem o ok da pessoa. **Pesquisar na web** pode continuar **Em breve**. O e-mail e o WhatsApp podem continuar pedindo **Conectar**. O chat em texto funciona assim mesmo.
 
 ## Dúvidas comuns
 
-**O que aparece em Progresso de hoje?** **Fila zerada**, quando não há item na fila.
+**Escrevi e o envio não sai.**
+Confira o destinatário. Depois do primeiro acesso ele já vem em **Meu Copilot**. Sem destinatário, não há para quem enviar.
 
-**Escrevi e o envio não sai.** Confira o destinatário. Depois do primeiro acesso ele já vem em **Meu Copilot**. Sem destinatário, não há para quem enviar.
+**Falei com o Meu Copilot. O administrador consegue ler?**
+Não. A conversa do Meu Copilot é sua. A conversa com um colaborador digital da operação é outra.
 
-**Falei com o Meu Copilot. O administrador consegue ler?** Não. Na criação, a tela diz que só você conversa com ele. A conversa com um colaborador digital da operação é outra.
+**Pedi um e-mail no chat e nada foi enviado.**
+Mensagem nova pedida no chat continua pedindo confirmação no próprio chat. **E-mail** e **WhatsApp** aparecem como **Conectar** enquanto o canal não foi configurado. Conectar não faz o envio sozinho.
 
-**Pedi um e-mail no chat e nada foi enviado.** Mensagem nova pedida no chat continua pedindo confirmação no próprio chat. **E-mail** e **WhatsApp** aparecem como **Conectar** enquanto o canal não foi configurado. Conectar não faz o envio sozinho.
+**A Torre me trouxe para cá com um texto pronto.**
+A barra de lançamento da Torre abre este chat com a mensagem já digitada, no colaborador que você escolheu lá. Você ainda confirma antes de enviar.
 
-**A Torre me trouxe para cá com um texto pronto.** A barra de lançamento da Torre abre este chat com a mensagem já digitada, no colaborador que você escolheu lá. Você ainda confirma antes de enviar.
-
-**Onde fica a conversa de ontem?** No menu, em Interações. A lista vazia diz: **Nenhuma interação ainda. Comece uma conversa com um colaborador digital.**
+**Onde fica a conversa de ontem?**
+Em **Conversas recentes** nesta tela, ou no menu em Interações. Sem histórico, a home diz **Nenhuma conversa ainda.**

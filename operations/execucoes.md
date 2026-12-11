@@ -1,6 +1,6 @@
 # Execuções
 
-Execuções mostra três tempos ao mesmo tempo: o que ainda vai rodar, o que está rodando e o que já terminou. Atividades, ao lado, só lê o que já fechou em sucesso ou falha. Se a pergunta é "está em andamento?", a resposta está aqui. A tela também se apresenta como Atividade do dia.
+Execuções mostra o que ainda vai rodar, o que está rodando e o que já terminou, com filtro e duas formas de ler a mesma ocorrência. Atividades, ao lado, só lê o que já fechou em sucesso ou falha. Se a pergunta é "está em andamento?", a resposta está aqui.
 
 ## Para que serve
 
@@ -12,43 +12,38 @@ Quem acompanha o projeto.
 
 ## Onde fica
 
-`/executions`. Lista ou linha do tempo. A lista serve para filtrar. A linha do tempo serve para ler a ordem.
+`/executions`. No menu do IA Operations é o item **Execuções**. A vista padrão é a **Lista**; a **Linha do tempo** lê a ordem no período.
 
 ## O que a tela mostra
 
 ![Lista de execuções](.gitbook/assets/execucoes-01.png)
 
-O título é **Execuções**. O canto marca **17 execuções**, **17 sucesso** e **0 erro**.
+O título é **Execuções**. A descrição é **Acompanhe ocorrências, resultados técnicos e saídas lógicas das tarefas.** O canto marca **N execuções**, **N sucesso** e **N erro**.
 
-A tela também se apresenta como **Atividade do dia**: as próximas execuções, as execuções recentes e o que está em andamento. O resumo pode dizer quantas tarefas estão agendadas para hoje, em quanto tempo vem a próxima, qual foi a última e se alguma está em execução.
+Você troca entre **Lista** e **Linha do tempo**. Abaixo dos filtros, as abas de resultado técnico contam o recorte: **Todos**, **Sucesso**, **Erro**, **Em execução**, **Aguardando**, **Cancelado** e **Interrompida pelo revisor**.
 
-{% hint style="info" %}
-Quando não há nada marcado para o dia, a mensagem é "Nenhuma execução agendada para hoje".
-{% endhint %}
+Cada linha traz o nome da tarefa, a versão (quando houver) e o colaborador, o resultado (por exemplo **Falhou** ou **Sucesso**), a origem, a data e as ações da linha.
 
-Essa mensagem não significa que o projeto nunca rodou. Significa que não há execução marcada para hoje.
-
-| Status | O que significa |
+| Resultado na lista | O que significa |
 | --- | --- |
-| Sucesso | A execução terminou |
-| Falhou | A execução terminou com falha |
-| Executando | A execução está em andamento |
+| Sucesso | A execução terminou sem falha |
+| Falhou | A execução terminou com falha (a aba de filtro chama isso de **Erro**) |
+| Em execução / Executando | A execução está em andamento |
 | Aguardando | A execução espera uma condição ou uma resposta |
 | Cancelado | A execução foi cancelada |
 | Interrompida pelo revisor | Um revisor interrompeu a execução |
-| Ignorado | O passo não rodou |
 
-Aguardando é o estado em que uma revisão humana pode estar no caminho. A fila para responder fica em Interações humanas. Ignorado é um passo que não rodou, diferente de falhou.
+Aguardando é o estado em que uma revisão humana pode estar no caminho. A fila para responder fica em Interações humanas. No detalhe do fluxo pode aparecer **Ignorado** para um passo que não rodou; isso é diferente de falhou e não é uma aba desta lista.
 
 ## Campos
 
-Busca, projeto, colaborador, resultado (sucesso, falha, em execução, aguardando, cancelada, interrompida), origem (agenda, manual e as outras que a tela listar) e intervalo de datas.
+**Buscar por tarefa ou execução...**, colaborador, resultado técnico, origem e intervalo de datas (**De** / **Até**).
 
-A origem diz por que a execução nasceu. Agenda é o horário da tarefa. Manual é um disparo feito por alguém. O intervalo de datas limita o período, independente do recorte Hoje da Torre.
+A origem diz por que a execução nasceu. Na tela aparecem, entre outras, **Agendamento**, **Manual**, **API**, **E-mail**, **WhatsApp** e **Chat**. O intervalo de datas limita o período, independente do recorte Hoje da Torre. O filtro de projeto só aparece na visão de plataforma, não nesta lista do projeto.
 
 ## O que dá para fazer
 
-Baixar, tentar de novo e encerrar. Quem tem permissão pode cancelar uma execução em andamento. Durante o pedido, o botão mostra **Cancelando...**.
+Na linha: baixar, tentar de novo e abrir o detalhe. Quem tem permissão pode cancelar uma execução em andamento. Durante o pedido, o botão mostra **Cancelando...**.
 
 {% hint style="info" %}
 Ao terminar, a mensagem é **Execução cancelada**.
@@ -79,5 +74,5 @@ Não nasce. Uma execução cancelada ou já encerrada não cria revisão humana.
 **A lista de tarefas diz que a última execução ficou indisponível.**
 A lista de tarefas continua aberta. O histórico e o estado ficam nesta tela, com busca, colaborador, resultado, origem e intervalo de datas.
 
-**Não há nada hoje, mas a tarefa existe.**
-A tarefa pode estar inativa, sob demanda, ou fora do dia. A mensagem "Nenhuma execução agendada para hoje" fala do dia, não do cadastro da tarefa.
+**Não há nada no período, mas a tarefa existe.**
+A tarefa pode estar inativa, sob demanda, ou fora do intervalo **De** / **Até**. A mensagem **Nenhuma execução encontrada** (ou **Nenhuma execução corresponde a estes filtros.**) fala do recorte e dos filtros, não do cadastro da tarefa.

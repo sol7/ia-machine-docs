@@ -16,11 +16,13 @@ Quem acompanha a operação. O link público é a página de quem responde sem e
 
 ## O que a tela mostra
 
-![Fila de interações humanas vazia no recorte](.gitbook/assets/interacoes-humanas-01.png)
+![Fila de interações humanas no recorte](.gitbook/assets/interacoes-humanas-01.png)
 
-O título é **Human-in-the-Loop**. O centro diz **Nenhuma interação neste recorte.**
+O título é **Human-in-the-Loop**. A descrição é **Interações humanas para decisões, validações e informações.** Sem itens no filtro, o centro diz **Nenhuma interação neste recorte.** Com itens, a lista traz código, solicitação, tarefa, colaborador digital, tipo, responsável, prazo e estado.
 
-Abas: todas, pendentes, respondidas, aprovadas, reprovadas, prazo estourado, canceladas. Lista ou grade.
+No topo há cartões de **Pendentes**, **Respondidas**, **Aprovadas**, **Reprovadas** e **Prazo encerrado**, além do período (por exemplo **Últimos 30 dias**) e **Notificações de interações**.
+
+Abas: **Todas**, **Pendentes**, **Respondidas**, **Aprovadas**, **Reprovadas**, **Timeout** e **Canceladas**. Lista ou grade.
 
 A aba recorta o estado. Pendentes é o que ainda espera alguém. As outras separam o que já teve desfecho. Lista ou grade mudam a apresentação, não o conteúdo.
 
@@ -37,7 +39,7 @@ O pedido traz a solicitação e o contexto configurados no fluxo. **Abrir para r
 | Aprovada | A revisão foi aprovada |
 | Reprovada | A revisão foi reprovada |
 | Respondida | A revisão foi respondida e o fluxo segue pela saída Respondido |
-| Prazo vencido | O prazo acabou e o fluxo segue pela saída Timeout |
+| Prazo encerrado / Timeout | O prazo acabou e o fluxo segue pela saída Timeout |
 | Cancelada | A revisão foi cancelada |
 
 Se houver outra revisão em seguida, a tela avisa qual acabou e qual é a próxima. Uma execução cancelada ou já encerrada não cria revisão humana.
