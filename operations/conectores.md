@@ -24,6 +24,8 @@ A lista só carrega com um projeto selecionado. Sem projeto, a plataforma avisa:
 
 O título é **Conectores**. O texto diz **Tudo que seus agentes podem acessar, em um só lugar.**
 
+A tela separa **Conectores personalizados** (**Conectores criados para este projeto.**) dos **Conectores** prontos (**Conectores prontos para os agentes deste projeto usarem.**), agrupados por categoria (por exemplo **Áudio & Mídia** e **Dados & Web**). Em personalizados, o cartão **Novo conector** inicia a criação. Cada cartão mostra o nome, a descrição e o estado (**Não conectado** enquanto a ligação não estiver feita).
+
 Há três usos, e eles não se substituem.
 
 1. **Conector do projeto.** Cadastra a ferramenta para o projeto. É esta lista. Criar, editar, autorizar e ligar ao colaborador ou à tarefa acontecem aqui.
@@ -38,7 +40,7 @@ Criar, editar, autorizar e ligar ao colaborador ou à tarefa. O formulário de c
 
 ## O que dá para fazer
 
-Criar, editar, autorizar e ligar o conector ao colaborador ou à tarefa.
+Abrir um conector do catálogo, criar um personalizado por **Novo conector**, editar, autorizar e ligar ao colaborador ou à tarefa.
 
 <table data-view="cards"><thead><tr><th>Os outros usos</th><th data-card-target data-type="content-ref">Abrir</th></tr></thead><tbody><tr><td><strong>Ficha do colaborador</strong><br>A seção Conectores vincula o que aquele colaborador pode usar.</td><td><a href="ficha.md">ficha</a></td></tr><tr><td><strong>Meu Copilot</strong><br>A etapa Autorizações escolhe o que o Copilot pode usar no chat e nas tarefas.</td><td><a href="/comecar/meu-copilot">meu-copilot</a></td></tr><tr><td><strong>Meus conectores</strong><br>Conectores que o Meu Copilot pode usar. Esta página é o catálogo do projeto.</td><td><a href="/assistant/meus-conectores">meus-conectores</a></td></tr></tbody></table>
 
