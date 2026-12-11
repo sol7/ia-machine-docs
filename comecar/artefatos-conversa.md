@@ -14,7 +14,7 @@ Na aba **IA Assistant**, abra **Meus artefatos**.
 
 ![Meus artefatos vazio no chat deste projeto](.gitbook/assets/artefatos-conversa-01.png)
 
-O título é **Meus artefatos**. O texto debaixo é **Artefatos que você criou em conversas com os agentes deste projeto.** O canto marca **0 artefato** e **0 colaboradores**.
+O título é **Meus artefatos**. O texto debaixo é **Artefatos que você criou em conversas com os agentes deste projeto.** O canto marca **0 artefatos** e **27 colaboradores**.
 
 A vista marcada é **Lista**. Ao lado está **Cards**. A busca diz **Buscar artefatos...**
 
@@ -44,6 +44,6 @@ A vista é **Lista**. **Cards** aparece e não é aberto. A busca fica vazia. Ne
 
 ## Dúvidas comuns
 
-O canto marca **0 artefato** e **0 colaboradores**. A frase do centro é **Você ainda não criou artefatos no chat deste projeto.** O rodapé repete **Nenhum resultado**.
+O canto marca **0 artefatos** e **27 colaboradores**. A contagem de colaboradores é do projeto; a lista de artefatos deste print continua vazia. A frase do centro é **Você ainda não criou artefatos no chat deste projeto.** O rodapé repete **Nenhum resultado**.
 
-<table data-view="cards"><thead><tr><th>Página</th><th data-card-target data-type="content-ref">Abrir</th></tr></thead><tbody><tr><td><strong>Artefatos do chat</strong><br>Guarda o que nasceu ou foi recebido no chat.</td><td><a href="https://ia-machine.gitbook.io/ia-machine-docs/assistant/ia-assistant/artefatos">https://ia-machine.gitbook.io/ia-machine-docs/assistant/ia-assistant/artefatos</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th>Página</th><th data-card-target data-type="content-ref">Abrir</th></tr></thead><tbody><tr><td><strong>Artefatos do chat</strong><br>Guarda o que nasceu ou foi recebido no chat.</td><td><a href="/assistant/artefatos">artefatos</a></td></tr></tbody></table>

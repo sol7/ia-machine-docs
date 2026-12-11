@@ -18,7 +18,7 @@ Meus artefatos em `/chat/artifacts`. Compartilhado comigo em `/chat/artifacts/sh
 
 ![Meus artefatos sem artefato criado no chat](.gitbook/assets/artefatos-01.png)
 
-O título é **Meus artefatos**. O canto marca **0 artefato**. O centro diz **Você ainda não criou artefatos no chat deste projeto.**
+O título é **Meus artefatos**. O texto debaixo é **Artefatos que você criou em conversas com os agentes deste projeto.** Neste print o canto marca **0 artefatos** e **27 colaboradores**. O centro diz **Você ainda não criou artefatos no chat deste projeto.**
 
 No menu, o grupo **Artefatos** tem duas listas:
 

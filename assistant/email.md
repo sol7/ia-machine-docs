@@ -14,9 +14,9 @@ No primeiro acesso, em **Perfil › Meu Copilot**, e pelo botão **Conectar** na
 
 ## O que a tela mostra
 
-![E-mail do Copilot na parte O que chega na caixa](.gitbook/assets/email-01.png)
+![E-mail do Copilot ainda Não configurado](.gitbook/assets/email-01.png)
 
-O e-mail do Copilot lê a sua caixa e envia em seu nome só quando você pede no chat.
+Neste print o passo **E-mail** está **Não configurado** (barra **4 de 8**). O cartão do meio diz **Copilot de Administrador** e **Só você conversa com ele**. A área da direita traz **Conecte seu e-mail**, o botão **Configurar e-mail** e a lista do que o Copilot passa a poder fazer depois da conexão. A **Zona de perigo** fica desligada enquanto não há conta ligada.
 
 {% hint style="info" %}
 Nada sai sozinho.

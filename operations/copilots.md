@@ -18,7 +18,7 @@ Quem tem projeto. Some sem projeto.
 
 ![Copilots ativos do projeto](.gitbook/assets/copilots-01.png)
 
-O título é **Copilots**. O texto diz **Os Copilots ativos do projeto**. O canto marca **6 ativos**.
+O título é **Copilots**. O texto diz **Os Copilots ativos do projeto**. O canto marca quantos estão ativos no projeto, no formato **N ativos**.
 
 Busca e filtro de canal: todos, e-mail, WhatsApp, nenhum. A ficha mostra canais, atividades e logs.
 

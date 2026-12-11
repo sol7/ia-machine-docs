@@ -39,7 +39,7 @@ Há dois cartões:
 | Cartão                              | O que faz                                                                                                                                         |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Trazer meu Copilot de outro projeto | Copia quem você é, o jeito de falar e a voz. O rádio **De qual projeto?** lista os projetos que já têm Copilot. O botão é **Trazer em 1 minuto**. |
-| Criar um Copilot do zero            | Abre os seis passos só para este projeto. A marca é **5 minutos**. O botão é **Começar do zero**.                                                 |
+| Criar um Copilot do zero            | Abre os passos do Meu Copilot só para este projeto. A marca é **5 minutos**. O botão é **Começar do zero**.                                         |
 
 Clique em **Começar do zero**.
 
@@ -49,25 +49,24 @@ O rodapé desta tela avisa: privado, só você conversa com seu Copilot, e dá p
 {% step %}
 ## Quem sou eu
 
-É o passo 1 de 6, obrigatório. A pergunta que fecha o passo é **O que você faz no trabalho?**. Nome e cargo não aparecem neste formulário.
+É o passo obrigatório **Quem sou eu** (neste print, **1 de 8**). A pergunta que fecha o passo é **O que você faz no trabalho?**. Nome e cargo não aparecem neste formulário.
 
 ![Passo Quem sou eu com o campo obrigatório preenchido](../.gitbook/assets/primeiro-acesso-03-quem-sou-eu.png)
 
-A tela traz o que já estava no cadastro para conferir. Dá para escrever ou usar **Falar em vez de escrever**, que grava um áudio curto e transforma em texto.
+O menu do Meu Copilot agrupa **SOBRE VOCÊ**, **SEUS CANAIS**, **MEUS CONTATOS** e **APRENDIZADO**. A tela traz o que já estava no cadastro para conferir. Dá para escrever ou usar **Falar em vez de escrever**, que grava um áudio curto e transforma em texto.
 
-Três blocos podem ficar vazios neste primeiro acesso:
+Blocos que podem ficar vazios neste passo:
 
-* **Seus e-mails ainda não foram lidos.** Conectar o e-mail preenche com a Leitura inicial. Também dá para acrescentar à mão.
+* **Seus e-mails ainda não foram lidos.** Conectar o e-mail preenche com a Leitura inicial (**Abrir a Leitura Inicial**). Também dá para acrescentar à mão.
 * **Com quem trabalho.** Nenhuma pessoa ainda. **+ Acrescentar pessoa** inclui alguém e o tratamento.
-* **Meus assuntos.** Nenhum assunto ainda.
 
-Com o campo obrigatório preenchido, o cartão **Seu Copilot** marca **Quem sou eu** como **Configurado** e a barra fica em **Pronto em 20%**. O Copilot aparece como **Em formação**. Clique em **Próximo**.
+O rodapé mostra **Anterior**, **Próximo** e **Salvar**. Clique em **Próximo**.
 {% endstep %}
 
 {% step %}
 ## Como eu falo
 
-É o passo 2 de 6, obrigatório. As escolhas definem o tom das respostas e a assinatura que vai no fim dos e-mails.
+É o passo obrigatório **Como eu falo**. As escolhas definem o tom das respostas e a assinatura que vai no fim dos e-mails.
 
 ![Passo Como eu falo com tom, tamanho e assinatura](../.gitbook/assets/primeiro-acesso-04-como-eu-falo.png)
 
@@ -82,21 +81,21 @@ Com o campo obrigatório preenchido, o cartão **Seu Copilot** marca **Quem sou 
 
 O bloco **Teste ao vivo**, no canto esquerdo, mostra uma resposta de exemplo enquanto você ajusta. Saudações e despedidas ficam recolhidas e são opcionais.
 
-O cartão passa a mostrar o resumo, neste exemplo **Equilibrado · respostas curtas**, e a barra vai a **Pronto em 40%**. **Quem sou eu** ganha o visto no menu. Clique em **Próximo**.
+O cartão passa a mostrar o resumo, neste exemplo **Equilibrado · respostas curtas**. **Quem sou eu** ganha o visto no menu. Clique em **Próximo**.
 {% endstep %}
 
 {% step %}
 ## Passe pelos passos opcionais
 
-Minha voz, E-mail e WhatsApp são os passos 3, 4 e 5. Nenhum deles impede o chat em texto. Neste percurso os três ficam **Não configurado**.
+**Minha voz**, **E-mail** e **WhatsApp** são opcionais. Nenhum deles impede o chat em texto. Neste percurso **E-mail** e **WhatsApp** ficam **Não configurado**.
 
-Siga até o passo 6. A barra continua em **40%**: passo pulado não entra em **Pronto em** e não ganha visto.
+Siga até **Autorizações**. Passo pulado não ganha visto no menu.
 {% endstep %}
 
 {% step %}
 ## Autorize e crie
 
-**Autorizações** é o passo 6 de 6, opcional. O texto pede as ferramentas e os conectores que este Copilot pode usar no chat e nas tarefas. Autorizar aqui não cadastra a ferramenta no projeto. O catálogo do projeto continua em **Conectores**, na aba **IA Operations**.
+**Autorizações** é opcional. O texto pede as ferramentas e os conectores que este Copilot pode usar no chat e nas tarefas. Autorizar aqui não cadastra a ferramenta no projeto. O catálogo do projeto continua em **Conectores**, na aba **IA Operations**.
 
 ![Passo Autorizações do Meu Copilot](../.gitbook/assets/primeiro-acesso-05-autorizacoes.png)
 
@@ -121,30 +120,29 @@ A aba **IA Assistant** abre o chat. A aba ao lado, **IA Operations**, é a opera
 
 ![Chat do IA Assistant logo depois de criar o Copilot](../.gitbook/assets/primeiro-acesso-06-chat.png)
 
-O que confere se o primeiro acesso terminou:
+O que confere se o primeiro acesso terminou, neste print:
 
-* A saudação usa o seu nome. O destinatário já é **Meu Copilot**.
-* O campo pede: **Escreva sua solicitação ou aperte / para atalhos rápidos.**
+* A saudação usa o seu nome (**Boa noite, Administrador.**). O título é **Como posso ajudar você hoje?**
+* O destinatário já é **Meu Copilot**, com **Fontes** e **Projeto**.
+* O campo pede: **Escreva sua solicitação...**
+* As ferramentas incluem **Habilidade**, **Tarefa**, **Artefato**, **BIMachine** e **Pesquisar na web** (**Em breve**).
+* **Habilidades** mostra **Nenhuma habilidade disponível**. **Conversas recentes** mostra **Nenhuma conversa ainda.**
 * **E-mail** e **WhatsApp** aparecem como **Conectar**. O chat em texto não espera esses canais.
-* **Progresso de hoje** mostra **Fila zerada**.
-* **Sua Mesa começa aqui** oferece **Conectar e-mail**, **Conectar WhatsApp** e **Ensinar o Copilot**.
-* **Para começar** traz pedidos prontos. Um deles entra no campo quando você clica.
+* **Na sua Mesa** conta **2 itens na seleção inicial da fila**.
 
-Em **Interações**, a lista vazia diz: **Nenhuma interação ainda. Comece uma conversa com um colaborador digital.** A primeira mensagem deste percurso sai no **Meu Copilot**, que já está escolhido no campo.
-
-**Minha agenda** e os blocos **Você prometeu** e **Te devem** podem ficar vazios. **Em breve**, em compromissos, é um recurso que ainda não está nesta tela.
+A primeira mensagem deste percurso sai no **Meu Copilot**, que já está escolhido no campo.
 {% endstep %}
 {% endstepper %}
 
 ## Limite deste percurso
 
-Sem projeto selecionado, o assistente não abre. A voz, o e-mail e o WhatsApp continuam **Não configurado** até alguém voltar em **Perfil › Meu Copilot**. Conectar um canal não faz o Copilot enviar sozinho.
+Sem projeto selecionado, o assistente não abre. O e-mail e o WhatsApp continuam **Não configurado** até alguém voltar em **Perfil › Meu Copilot**. Conectar um canal não faz o Copilot enviar sozinho.
 
 ## Dúvidas comuns
 
 Criei o Copilot e ele não aparece em Colaboradores digitais. Esta lista, em **IA Operations**, é a dos agentes da operação. O Meu Copilot fica no **IA Assistant** e a conversa é só sua.
 
-A barra parou em 40%. Os passos 3, 4 e 5 ficaram sem configurar. O chat já funciona. Completar voz, e-mail ou WhatsApp aumenta o **Pronto em** quando o passo é salvo.
+**E-mail** e **WhatsApp** ficaram sem configurar. O chat já funciona. Completar voz, e-mail ou WhatsApp fica em **Perfil › Meu Copilot**.
 
 O envio do chat não sai. Confira o destinatário. Neste percurso ele já vem em **Meu Copilot**. Sem destinatário, não há para quem enviar.
 

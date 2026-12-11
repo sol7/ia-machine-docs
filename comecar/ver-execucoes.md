@@ -12,19 +12,19 @@ description: "Ler a lista de Execuções, os filtros visíveis e a paginação, 
 
 No menu lateral, em **Orquestração e execução**, clique em **Execuções**.
 
-![Lista de execuções com 17 registros e a primeira página aberta](.gitbook/assets/06-execucoes-lista.png)
+![Lista de execuções com 666 registros e a primeira página aberta](.gitbook/assets/06-execucoes-lista.png)
 
-Neste print o canto direito marca **17 execuções**, **17 sucesso** e **0 erro**.
+Neste print o canto direito marca **666 execuções**, **175 sucesso** e **491 erro**.
 {% endstep %}
 
 {% step %}
 ## Leia uma linha
 
-Cada linha traz o nome da tarefa, a versão, o colaborador, o estado, o canal e a data.
+Cada linha traz o nome da tarefa, a versão, o colaborador, o estado, a origem e a data.
 
-Neste print a primeira linha é **Mover a papelera los correos enviados por mí**, **Versão 0.1**, colaborador **Martin Ricardo Piñeyro Wibe**. O estado é **Concluído**, com **Sucesso em 18 segundos**. O canal é **Chat**. A data é **08/11 20:04**. Outras linhas deste print usam o canal **API** e também estão **Concluído**.
+Neste print a primeira linha é **Monitoramento API Cacau e Açúcar**, **Versão 3.8**, colaborador **Pedro**. O estado é **Falhou**, com **Falhou em 3 segundos**. A origem é **Agendamento**. A data é **11/12 18:40**. As outras linhas visíveis desta página também estão **Falhou**, com a mesma tarefa e origem **Agendamento**.
 
-O fim de cada linha tem dois ícones. Este percurso não clica neles.
+O fim de cada linha tem ícones de tentar de novo, ver e baixar. Este percurso não clica neles.
 {% endstep %}
 
 {% step %}
@@ -37,17 +37,17 @@ Os filtros visíveis neste print:
 | Filtro | Neste print |
 | --- | --- |
 | Colaborador | Todos |
-| Resultado técnico | O nome começa assim e o restante fica cortado na tela. |
+| Resultado técnico | Todos |
 | Origem | Todas |
-| Período | 7 dias |
+| Período | **De: 04/12/2026** **Até: 11/12/2026** |
 
 As abas contam o estado. Neste print:
 
 | Aba | Contagem |
 | --- | --- |
-| Todos | 17 |
-| Sucesso | 17 |
-| Erro | 0 |
+| Todos | 666 |
+| Sucesso | 175 |
+| Erro | 491 |
 | Em execução | 0 |
 | Aguardando | 0 |
 | Cancelado | 0 |
@@ -59,7 +59,7 @@ Este percurso não troca aba nem filtro. A lista continua na aba **Todos**.
 {% step %}
 ## Passe de página
 
-O rodapé diz **Exibindo 1-10 de 17 execuções**. O seletor mostra **10 por página**. As páginas marcadas são **1** e **2**. A página **1** está aberta.
+O rodapé diz **Exibindo 1–10 de 666 execuções**. O seletor mostra **10 por página**. As páginas marcadas vão até **67**. A página **1** está aberta.
 
 A segunda página não entra neste percurso.
 {% endstep %}
@@ -67,10 +67,10 @@ A segunda página não entra neste percurso.
 
 ## Limite deste percurso
 
-A tela mostra **Lista** e **Linha do tempo**. O passo a passo fica em **Lista**. Os dois ícones do fim da linha aparecem e não são abertos. O filtro **Resultado técnico** fica cortado neste print, então o texto não completa as opções dele.
+A tela mostra **Lista** e **Linha do tempo**. O passo a passo fica em **Lista**. Os ícones do fim da linha aparecem e não são abertos. Os totais do canto mudam com o projeto e com o intervalo **De** / **Até**.
 
 ## Dúvidas comuns
 
-As marcas do canto dizem **17 sucesso** e **0 erro**, e a aba **Erro** também está em 0. As linhas visíveis estão **Concluído**.
+As marcas do canto dizem **175 sucesso** e **491 erro**, e a aba **Erro** está em **491**. As linhas visíveis desta primeira página estão **Falhou**.
 
-O canal desta primeira página é **Chat** ou **API**. A aba **Em execução** e a aba **Aguardando** existem e, neste print, estão em zero.
+A origem desta primeira página é **Agendamento**. A aba **Em execução** e a aba **Aguardando** existem e, neste print, estão em zero.

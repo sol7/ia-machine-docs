@@ -14,11 +14,22 @@ Na aba **IA Assistant**, no topo do menu, clique em **Minha Mesa**.
 
 ![Minha Mesa com a seleção inicial da fila](.gitbook/assets/minha-mesa-01.png)
 
-A saudação usa o horário e o seu nome. O título é **Sua mesa de trabalho**. O botão **Começar pelo mais urgente** inicia pelo que a Mesa marca como prioridade. Quando há itens, a linha conta quantos estão na seleção inicial da fila.
+A saudação usa o horário e o seu nome. Neste print: **Boa noite, Administrador.** O título é **Sua mesa de trabalho**. O texto debaixo pede para conectar um canal ou ensinar o Copilot. O botão **Começar pelo mais urgente** inicia pelo que a Mesa marca como prioridade. Ao lado, a linha conta **2 itens na seleção inicial da fila**.
 
-Os cartões **Pessoas**, **Com o Copilot**, **Decisões** e **Respondidas hoje** recortam o que aparece. À direita ficam **Canais**, **Minha agenda** e **Compromissos**.
+Os cartões deste print:
 
-Sem nada esperando, a tela diz **Sua mesa começa aqui.** e oferece **Conectar e-mail**, **Conectar WhatsApp**, **Ensinar o Copilot** e pedidos em **Para começar**.
+| Cartão | Neste print |
+| --- | --- |
+| **Itens de Pessoas** | **0** |
+| **Com o Copilot** | **2** |
+| **Decisões** | **0** |
+| **Respondidas hoje** | **0** |
+
+A faixa **POSSO FAZER POR VOCÊ** sugere um horário livre (neste print, **hoje às 20:15**) com **Reservar** e **Agora não**. Este percurso não clica nesses botões.
+
+O bloco central diz **Sua mesa começa aqui.** e oferece **Conectar e-mail**, **Conectar WhatsApp**, **Ensinar o Copilot** e pedidos em **PARA COMEÇAR**.
+
+À direita ficam **CANAIS** (neste print, **E-mail**, **WhatsApp** e **Agenda** pedem conectar; **Contatos** marca **0 contato**), **MINHA AGENDA** (com tarefas do Copilot na linha do tempo) e **COMPROMISSOS**.
 {% endstep %}
 {% endstepper %}
 

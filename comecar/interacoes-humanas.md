@@ -4,7 +4,7 @@ description: "Ler a fila de Interações humanas no recorte dos últimos 30 dias
 
 # Interações humanas
 
-**Interações humanas** é a fila do que espera uma pessoa. Este percurso só lê a tela. Neste print a fila do recorte está vazia.
+**Interações humanas** é a fila do que espera uma pessoa. Este percurso só lê a tela.
 
 {% stepper %}
 {% step %}
@@ -20,33 +20,28 @@ Os contadores deste print:
 
 | Contador | Neste print |
 | --- | --- |
-| **Pendentes** | **0**, **0 vs. período anterior** |
-| **Respondidas** | **0**, **0 vs. período anterior** |
-| **Aprovadas** | **0**, **0% de aprovação** |
-| **Reprovadas** | **0**, **0% das respondidas** |
-| **Prazo encerrado** | **0**, **0% do total** |
+| **Pendentes** | **0** |
+| **Respondidas** | **1** |
+| **Aprovadas** | **1** (100% de aprovação) |
+| **Reprovadas** | **0** |
+| **Prazo encerrado** | **0** |
 
-As abas são **Todas**, **Pendentes (0)**, **Respondidas (0)**, **Aprovadas (0)**, **Reprovadas (0)**, **Timeout (0)** e **Canceladas (0)**. **Todas** é a aba marcada.
+As abas são **Todas**, **Pendentes (0)**, **Respondidas (1)**, **Aprovadas (1)**, **Reprovadas (0)**, **Timeout (0)** e **Canceladas (1)**. **Todas** é a aba marcada.
 
-O filtro de pessoas está em **Todos os colaboradores digitais**. Ao lado ficam **Filtros** e **Mais recentes**. O centro da lista diz **Nenhuma interação neste recorte.**
+A lista mostra colunas de código, solicitação, tarefa, colaborador digital, tipo, responsável, prazo e estado. Neste print há duas linhas (uma **Aprovada**, uma **Cancelada**). O rodapé diz **Exibindo 1–2 de 2 interações**.
 
-Os quatro blocos de baixo:
+Embaixo ficam **Volume de interações**, **Status das interações**, **Tipos de interação** e **Principais responsáveis**, com dados do período.
 
-| Bloco | Neste print |
-| --- | --- |
-| **Volume de interações** | **Sem dados no período.** |
-| **Status das interações** | **0** **total**. **Pendente** **0 (0%)**, **Respondida** **0 (0%)**, **Prazo encerrado** **0 (0%)**, **Cancelada** **0 (0%)** |
-| **Tipos de interação** | **Sem dados no período.** |
-| **Principais responsáveis** | **Sem dados no período.** |
+Sem itens no filtro, o centro diria **Nenhuma interação neste recorte.**
 {% endstep %}
 {% endstepper %}
 
 ## Limite deste percurso
 
-O período marcado é **Últimos 30 dias**. **Notificações de interações** aparece e não é aberto. As abas estão todas em zero. Este passo a passo não troca a aba nem o filtro.
+O período marcado é **Últimos 30 dias**. **Notificações de interações** aparece e não é aberto. Este passo a passo não troca a aba nem o filtro.
 
 ## Dúvidas comuns
 
-Os cinco contadores estão em **0**. A frase do meio é **Nenhuma interação neste recorte.** **Volume de interações**, **Tipos de interação** e **Principais responsáveis** dizem **Sem dados no período.**
+Esta fila não é o histórico de conversas do Assistant. Conversas do chat ficam em **Interações** / **Minhas conversas**.
 
-<table data-view="cards"><thead><tr><th>Página</th><th data-card-target data-type="content-ref">Abrir</th></tr></thead><tbody><tr><td><strong>Interações humanas</strong><br>Fila do que o fluxo parou para uma pessoa decidir ou responder.</td><td><a href="https://ia-machine.gitbook.io/ia-machine-docs/operations/forca-de-trabalho/interacoes-humanas">https://ia-machine.gitbook.io/ia-machine-docs/operations/forca-de-trabalho/interacoes-humanas</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th>Página</th><th data-card-target data-type="content-ref">Abrir</th></tr></thead><tbody><tr><td><strong>Interações humanas</strong><br>Fila do que o fluxo parou para uma pessoa decidir ou responder.</td><td><a href="/operations/interacoes-humanas">interacoes-humanas</a></td></tr></tbody></table>
