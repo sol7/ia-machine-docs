@@ -62,7 +62,7 @@ export const FILA_PADRAO: AreaItem[] = [
     id: "operations/atividades",
     secao: "operations",
     pagina: "atividades.md",
-    rotaProduto: "/activities",
+    rotaProduto: "/central/activities",
     titulo: "Atividades",
   },
   {
